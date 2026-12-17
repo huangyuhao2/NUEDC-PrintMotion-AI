@@ -1,0 +1,13 @@
+# Release binary archives should be uploaded to GitHub Releases, not committed to Git
+*.zip
+*.7z
+*.dll
+*.pyd
+*.exe
+*.pdb
+.runtime_config.json
+.env
+.venv/
+__pycache__/
+outputs/
+*.log

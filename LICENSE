@@ -1,0 +1,45 @@
+NUEDC PrintMotion AI — 软件许可协议 (Freeware / All Rights Reserved)
+
+版权所有 (c) 2026 NUEDC PrintMotion AI 作者团队。保留所有权利。
+
+1. 免费使用授权
+   本软件（包括预编译的 SolidWorks 插件二进制文件、编译后的本地计算引擎模块、内置标准件模型库、安装脚本及文档）免费授权给个人用户、高校师生及全国大学生电子设计竞赛（NUEDC）等各类科创竞赛参赛团队用于学习、科研与竞赛设计等非商业用途。
+
+2. 源代码与知识产权声明
+   本软件为闭源免费分发软件（Freeware，非开源协议）。除本仓库公开提供的安装脚本、文档与配置示例外，插件与 AI 引擎的核心算法及源代码均归原作者独家所有，不随安装包公开或授予源码修改权。
+
+3. 禁止事项
+   未经作者书面许可，任何个人或组织不得：
+   (a) 对本软件中的二进制组件（.dll / .pyd 等）进行反编译、反汇编、逆向工程或试图提取源代码；
+   (b) 去除、修改或隐藏软件中的版权声明与标识；
+   (c) 将本软件用于商业销售、付费培训捆绑、二次打包牟利或作为商业软件的一部分重新分发。
+
+4. 允许分享方式
+   欢迎向同学、实验室或竞赛团队分享本项目的官方 GitHub 主页及 Releases 下载链接，或保持原始未修改状态传递官方发布的安装包压缩文件。
+
+5. 免责声明
+   本软件按“现状”（AS IS）提供，不附带任何明示或暗示的担保。使用者在将生成的 3D 模型投入实物加工、3D 打印或电赛作品装配前，应自行进行工程复核与安全测试；因使用本软件产生的任何直接或间接损失，作者不承担法律责任。
+
+---
+
+NUEDC PrintMotion AI — Software License Agreement (Freeware / All Rights Reserved)
+
+Copyright (c) 2026 NUEDC PrintMotion AI Authors. All rights reserved.
+
+1. Grant of License
+   Permission is granted free of charge to individuals, educators, students, and academic competition teams (such as NUEDC) to download, install, and use the distributed binary release of this software strictly for personal, educational, research, and non-commercial purposes.
+
+2. Proprietary Rights
+   This software is distributed as closed-source freeware. All intellectual property rights, title, and interest in and to the source code and compiled binaries remain exclusively with the author(s).
+
+3. Restrictions
+   You may NOT, without prior written permission from the author(s):
+   (a) reverse engineer, decompile, disassemble, or otherwise attempt to derive source code from any compiled binary (.dll, .pyd, etc.);
+   (b) remove or alter any copyright or proprietary notices;
+   (c) sell, sublicense, repackage for profit, or use this software for commercial distribution.
+
+4. Redistribution
+   Sharing links to the official GitHub Releases page or redistributing the unmodified official release archive non-commercially with attribution is permitted.
+
+5. Disclaimer of Warranty
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
